@@ -1,0 +1,51 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Large pretraining data (keep small metadata files tracked)
+pretrain_data/*.bin
+
+# Training outputs, checkpoints, and model weights
+pretrain_out/
+checkpoints/
+runs/
+wandb/
+swanlog/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Duplicate tokenizer archive; the extracted tokenizer directory is tracked
+tokenizer_15k.zip
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
